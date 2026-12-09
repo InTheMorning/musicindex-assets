@@ -1,8 +1,8 @@
 {
   "files": {
     "brand/apple-touch-icon-api.png": {
-      "sha256": "20cbdeaa8a9ad739edc3ca5309cebb3657e419562e907599ca826842ee2fb44c",
-      "bytes": 3695,
+      "sha256": "babc83ba5097d637fd02db3cee89a3f380fd8e0583d4db7735f5c73604494534",
+      "bytes": 1422,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/apple-touch-icon.png": {
@@ -15,14 +15,14 @@
       "bytes": 957,
       "license": "All rights reserved (LICENSE)"
     },
-    "brand/favicon-api-32.png": {
-      "sha256": "a33d11970b2cb17c2653be3dc2eb9fccca3d398a7448bd5b4544c4ce90ebb99a",
-      "bytes": 1229,
+    "brand/favicon-api.ico": {
+      "sha256": "3fee37690779d29d9dcf65666f971e7c403d150d69e5f4cd0ea4c1bf38f29afe",
+      "bytes": 15086,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/favicon-api.svg": {
-      "sha256": "3c5b0bd5e3ffedcf2c7bd6cce661e6d6479a56c818ca00cacbacf459806fdc7d",
-      "bytes": 1151,
+      "sha256": "bcab5c6c46811e4b39d54ae219136bfedc19adcb95579fa8f30c18f980f0de23",
+      "bytes": 463,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/favicon.svg": {
@@ -58,6 +58,16 @@
     "brand/hitit-mark.svg": {
       "sha256": "5d7a2804c4d52db2b9925a0a8c0a384351f5212dc13f9f0e6cadae5be0396970",
       "bytes": 589,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/icon-api-192.png": {
+      "sha256": "eec13d02bb1892a96a2d3648b175a4f9abc03accfacc9650bcb2faf60dd81127",
+      "bytes": 1430,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/icon-api-512.png": {
+      "sha256": "632814875594804c961ac31eadb06a85d8e77a3f942a065f8032cc8c33b8eb51",
+      "bytes": 3820,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/musicindex-brand-overview.png": {
