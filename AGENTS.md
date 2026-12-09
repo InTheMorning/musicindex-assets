@@ -37,6 +37,8 @@ no rule of its own.
   attribute are removed.
 - No Lucide icon is changed yet. `icons/CHANGES.md` does not exist until the
   first change.
+- The HitIt and Studio app icons and marks are in `brand/`, with the names
+  `hitit-*` and `studio-*`. Each app keeps a copy.
 
 ## Working Rules
 

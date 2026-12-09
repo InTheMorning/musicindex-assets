@@ -30,6 +30,36 @@
       "bytes": 911,
       "license": "All rights reserved (LICENSE)"
     },
+    "brand/hitit-icon-dark-1024.png": {
+      "sha256": "6538a89312c7bd33d27e477d48f29235d00a656c16b3f2fa132e4ffeeb18d8ba",
+      "bytes": 67191,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/hitit-icon-dark.svg": {
+      "sha256": "090b0b6e249af8009031e2a516027210a2ea9c0b3004798212cc4b15f8ce7ddb",
+      "bytes": 663,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/hitit-icon-light-1024.png": {
+      "sha256": "a2be1c5c4f1ab8befb6133a2f739c665d62803984638a087760cff62c010ee77",
+      "bytes": 66310,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/hitit-icon-light.svg": {
+      "sha256": "966a963984f54e21a98dd83d30436ee1444b95fd97c5e89e0bb4037d0c5d479d",
+      "bytes": 663,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/hitit-mark-mono.svg": {
+      "sha256": "87ce1fdf898f16db1df6962656b54b6f3b26de205116cfc0dd941f3a4966d73a",
+      "bytes": 393,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/hitit-mark.svg": {
+      "sha256": "5d7a2804c4d52db2b9925a0a8c0a384351f5212dc13f9f0e6cadae5be0396970",
+      "bytes": 589,
+      "license": "All rights reserved (LICENSE)"
+    },
     "brand/musicindex-brand-overview.png": {
       "sha256": "e34831076d3dcc4c6cf92eff76877421b8252977be45e077674d40b2c550d711",
       "bytes": 81008,
@@ -63,6 +93,36 @@
     "brand/musicindex-mark.svg": {
       "sha256": "532f401e4a612de560b51c836ce37f8f35a2f73597e75f90e38fba6e5ddf4f92",
       "bytes": 640,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/studio-icon-dark-1024.png": {
+      "sha256": "c47c8c9672804936bd566a1e4bf1327f1a1cdaf5fc999e271bf39748f4141a58",
+      "bytes": 74840,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/studio-icon-dark.svg": {
+      "sha256": "860467808ec73b477560e87765778081e71432c566f872a0738e3dc36577e48f",
+      "bytes": 876,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/studio-icon-light-1024.png": {
+      "sha256": "1f5e100606393802858ddc4a524ba58b9aa6fb1a09f60360fe948904a1dabab5",
+      "bytes": 70298,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/studio-icon-light.svg": {
+      "sha256": "28d9340d06b8047825f835fa60a47bfc9721aec4a0666755e970be0948e5fb4f",
+      "bytes": 876,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/studio-mark-mono.svg": {
+      "sha256": "aa022c78d7a2292380b1c8fd0613790f67e5b9fb008a0a7dd69b22b7401e573d",
+      "bytes": 523,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/studio-mark.svg": {
+      "sha256": "945ac8fc488730c139b62eb996312afbd6031495c9d93f93fd43a7ad357dc060",
+      "bytes": 802,
       "license": "All rights reserved (LICENSE)"
     },
     "fonts/figtree/Figtree-Bold.ttf": {
