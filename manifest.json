@@ -11,23 +11,28 @@
       "license": "All rights reserved (LICENSE)"
     },
     "brand/favicon-32.png": {
-      "sha256": "22c2719a193f23bc831d5ab53292a224b7c366c8292d1720e76855a67eff8c98",
-      "bytes": 957,
+      "sha256": "9a528e0b108ba815bc0b96fc22ee44e0c869c0ffcca5753297672c8eda0efbd0",
+      "bytes": 916,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/favicon-api.ico": {
-      "sha256": "3fee37690779d29d9dcf65666f971e7c403d150d69e5f4cd0ea4c1bf38f29afe",
+      "sha256": "d23397756134c59770dc36fbabb477b8fe504c0e185e6fde9299140b1c77b8a2",
       "bytes": 15086,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/favicon-api.svg": {
-      "sha256": "bcab5c6c46811e4b39d54ae219136bfedc19adcb95579fa8f30c18f980f0de23",
-      "bytes": 463,
+      "sha256": "b3fd7055217cf3c9071d028c9e6701d7b668bdd127d62e89476addb002e70062",
+      "bytes": 349,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/favicon.svg": {
-      "sha256": "2b7f2e81abc6267c24daecabeefdcde6372d789d271af17535f0d07e818d40a3",
-      "bytes": 911,
+      "sha256": "bc84d699449681c09bbab6e6da9757566c2feaa54b81eeaed15e7c792252a3e2",
+      "bytes": 725,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/hitit-favicon.svg": {
+      "sha256": "4275e0a127b69b8f12206becf24ebc34cc8f6a6a09d796bff851c759ff296478",
+      "bytes": 568,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/hitit-icon-dark-1024.png": {
@@ -105,6 +110,11 @@
       "bytes": 640,
       "license": "All rights reserved (LICENSE)"
     },
+    "brand/rainbrook-favicon.svg": {
+      "sha256": "63672df6487c3a22056ee2130a472d9f817c5a8186415defd14a4867c05af712",
+      "bytes": 678,
+      "license": "All rights reserved (LICENSE)"
+    },
     "brand/rainbrook-icon-dark-1024.png": {
       "sha256": "f438d8be1d6f4e2061474baf4f59d81bd6b1d46893b3ba7699240011227e5323",
       "bytes": 29473,
@@ -143,6 +153,11 @@
     "brand/rainbrook-mark.svg": {
       "sha256": "58119ad56bb65f0b4725d73559cfe4b47d5743c8ca90a45f4921b64b45af517d",
       "bytes": 645,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/studio-favicon.svg": {
+      "sha256": "e5f44ce95dfe96947acb889c5a2027a1e84b6fc0b613b066be5981cabec71f1d",
+      "bytes": 525,
       "license": "All rights reserved (LICENSE)"
     },
     "brand/studio-icon-dark-1024.png": {
