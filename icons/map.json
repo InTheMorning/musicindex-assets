@@ -167,6 +167,13 @@
       "material_fill": false
     },
     {
+      "meaning": "add to the Library",
+      "lucide": null,
+      "sf_symbol": "plus.circle",
+      "material": "add_circle",
+      "material_fill": false
+    },
+    {
       "meaning": "remove from the Library",
       "lucide": null,
       "sf_symbol": "trash",
@@ -177,7 +184,8 @@
       "meaning": "remove from a playlist",
       "lucide": null,
       "sf_symbol": "minus.circle",
-      "material": null
+      "material": "do_not_disturb_on",
+      "material_fill": false
     },
     {
       "meaning": "Live tab",
