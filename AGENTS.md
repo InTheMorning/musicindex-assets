@@ -57,6 +57,8 @@ These rules are advisory. musicindex ADR 0022 owns them.
 
 - Run `python3 scripts/check.py write` in the same commit as each change of a
   file. Then run `python3 scripts/check.py verify`.
+- Run `python3 scripts/test_check.py` after each change of `scripts/check.py`
+  or `scripts/copies.json` (musicindex ADR 0147 R-ASSETS-4).
 - Run `python3 scripts/preview.py` in the same commit as each change of an
   icon or a brand file. It writes `previews/icons.svg`, `previews/brand.svg`
   and `previews/apps.svg`.

@@ -59,6 +59,21 @@ def scan():
     return dict(sorted(files.items()))
 
 
+def holds(folder, rel):
+    """True when the folder is in the path of rel, or holds its first folder.
+
+    For example, the folder Rainbrook holds the copy
+    Rainbrook/Assets.xcassets/AppIcon.appiconset/icon.png, and so does the
+    folder that holds Rainbrook.
+    """
+    parts = rel.split("/")[:-1]
+    full = os.path.abspath(folder).replace(os.sep, "/").split("/")
+    for n in range(1, len(parts) + 1):
+        if full[-n:] == parts[:n]:
+            return True
+    return bool(parts) and os.path.isdir(os.path.join(folder, parts[0]))
+
+
 def css_values(text, name):
     return {v.strip().lower() for v in re.findall(r"(?<![\w-])" + re.escape(name) + r"\s*:\s*([^;}]+)", text)}
 
@@ -149,11 +164,15 @@ def main():
         renamed = json.load(open(COPIES, encoding="utf-8"))["renamed"]
         bad = 0
         for folder in sys.argv[2:]:
+            expected = [rel for rel in renamed if holds(folder, rel)]
+            found = set()
             for base, _, names in os.walk(folder):
                 for name in sorted(names):
                     path = os.path.join(base, name)
-                    tail = [rel for rel in renamed if path.replace(os.sep, "/").endswith("/" + rel)]
+                    full = os.path.abspath(path).replace(os.sep, "/")
+                    tail = [rel for rel in renamed if full.endswith("/" + rel)]
                     if tail:
+                        found.add(tail[0])
                         asset = renamed[tail[0]]
                         if sha256(path) == manifest[asset]["sha256"]:
                             print(f"same: {path} = {asset}")
@@ -170,8 +189,13 @@ def main():
                     else:
                         bad += 1
                         print(f"differs: {path} has the name of {by_name[name][0][0]}, but other bytes")
+            for rel in expected:
+                if rel not in found:
+                    bad += 1
+                    print(f"missing: {folder} holds the folders of {rel} (scripts/copies.json), but not the copy")
         if bad:
-            print("Copy the asset from musicindex-assets, or change the asset through a musicindex decision record.")
+            print("musicindex ADR 0147 R-ASSETS-4: copy the asset from musicindex-assets to the path of the app, or")
+            print("change the asset or scripts/copies.json through a musicindex decision record.")
             sys.exit(1)
         return
     print(__doc__)
