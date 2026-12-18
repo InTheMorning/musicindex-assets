@@ -156,12 +156,27 @@
       "meaning": "download",
       "lucide": null,
       "sf_symbol": "arrow.down.circle",
-      "material": null
+      "material": "download",
+      "material_fill": false
     },
     {
       "meaning": "remove the download",
       "lucide": null,
       "sf_symbol": "arrow.down.circle.badge.xmark",
+      "material": "file_download_off",
+      "material_fill": false
+    },
+    {
+      "meaning": "remove from the Library",
+      "lucide": null,
+      "sf_symbol": "trash",
+      "material": "delete",
+      "material_fill": false
+    },
+    {
+      "meaning": "remove from a playlist",
+      "lucide": null,
+      "sf_symbol": "minus.circle",
       "material": null
     },
     {
@@ -263,13 +278,15 @@
       "meaning": "selected item",
       "lucide": null,
       "sf_symbol": "checkmark.circle.fill",
-      "material": null
+      "material": "check_circle",
+      "material_fill": true
     },
     {
       "meaning": "item not selected",
       "lucide": null,
       "sf_symbol": "circle",
-      "material": null
+      "material": "radio_button_unchecked",
+      "material_fill": false
     },
     {
       "meaning": "drag to reorder",
