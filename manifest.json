@@ -105,6 +105,46 @@
       "bytes": 640,
       "license": "All rights reserved (LICENSE)"
     },
+    "brand/rainbrook-icon-dark-1024.png": {
+      "sha256": "f438d8be1d6f4e2061474baf4f59d81bd6b1d46893b3ba7699240011227e5323",
+      "bytes": 29473,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/rainbrook-icon-dark.svg": {
+      "sha256": "753d3f3b88738d88df9a52e6f49902d56f3c81d76df3aceb3a25f06874e203b3",
+      "bytes": 719,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/rainbrook-icon-light-1024.png": {
+      "sha256": "091d0d9ed7b6c85e5e394ebf8a7f5f3fb709bfe077b98dadf9c997729a1fcf29",
+      "bytes": 28179,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/rainbrook-icon-light.svg": {
+      "sha256": "b7c8ed3db5a45d27cd412ca512fce647454e6897ece37489eb8d1db524f4ffd4",
+      "bytes": 719,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/rainbrook-icon-square-1024.png": {
+      "sha256": "1c0fade7b15d64d52405b77f4dbf6a9ad8a18fac4df50e0587f9680be7c08124",
+      "bytes": 17582,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/rainbrook-icon-square.svg": {
+      "sha256": "cecc98d041c1a3c53ad4d711053ce518f18d5f4fa3511bcec3f77e78822d323b",
+      "bytes": 710,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/rainbrook-mark-mono.svg": {
+      "sha256": "6dce1466cab77ba7873427c412e0aafa5fca995eaf400dfe8da43659ee612c02",
+      "bytes": 414,
+      "license": "All rights reserved (LICENSE)"
+    },
+    "brand/rainbrook-mark.svg": {
+      "sha256": "58119ad56bb65f0b4725d73559cfe4b47d5743c8ca90a45f4921b64b45af517d",
+      "bytes": 645,
+      "license": "All rights reserved (LICENSE)"
+    },
     "brand/studio-icon-dark-1024.png": {
       "sha256": "c47c8c9672804936bd566a1e4bf1327f1a1cdaf5fc999e271bf39748f4141a58",
       "bytes": 74840,
@@ -609,6 +649,11 @@
       "sha256": "4c395891eab4d1e5627c5d414a16db037317cb2f12453de0f3a1130964c6d444",
       "bytes": 390,
       "license": "ISC, with MIT for the Feather-derived icons (icons/lucide/LICENSE-LUCIDE)"
+    },
+    "icons/map.json": {
+      "sha256": "c46e2899f2270b6d41e457d81cd57f4522547e8415c0fc18c4962a3f0904ca95",
+      "bytes": 8457,
+      "license": "All rights reserved (LICENSE)"
     },
     "tokens/tokens.json": {
       "sha256": "e29fab7b28a7ecc079a1f1db6d6dd9f168d9d4a63da5fec09cb6473f835cf7ed",

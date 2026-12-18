@@ -2,13 +2,14 @@
 
 ## What This Repository Is
 
-This repository holds the shared assets of musicindex.org, musicindex-studio
-and HitIt. The assets are the brand files, the Figtree font, the Lucide icons
-that the apps use, two custom icons, and the design tokens. It has no app
-code.
+This repository holds the shared assets of five apps: musicindex.org,
+musicindex-studio, HitIt, Rainbrook and Rainbrook for Android. The assets are
+the brand files, the Figtree font, the Lucide icons of the apps, two custom
+icons, the icon map and the design tokens. It has no app code.
 
 The musicindex repository owns each rule about these assets. Its ADR 0022
-makes this repository the one place for the assets. ADR 0020 and ADR 0021
+makes this repository the one place for the assets. Its ADR 0147 adds the two
+phone apps. ADR 0020 and ADR 0021
 give the rules for the tokens, the shapes and the art. This repository states
 no rule of its own.
 
@@ -37,8 +38,18 @@ no rule of its own.
   attribute are removed.
 - No Lucide icon is changed yet. `icons/CHANGES.md` does not exist until the
   first change.
-- The HitIt and Studio app icons and marks are in `brand/`, with the names
-  `hitit-*` and `studio-*`. Each app keeps a copy.
+- The HitIt, Rainbrook and Studio app icons and marks are in `brand/`, with
+  the names `hitit-*`, `rainbrook-*` and `studio-*`. Each app keeps a copy.
+  Rainbrook copies `rainbrook-icon-square-1024.png` as its AppIcon file.
+  Rainbrook for Android converts the mark into the vector XML of its adaptive
+  icon, so `compare` cannot examine that icon.
+- `icons/map.json` gives the Lucide name, the SF Symbol name and the Material
+  Symbol name of each icon meaning (musicindex ADR 0147 R-ASSETS-3). It holds
+  names only. Rainbrook uses SF Symbols, and Rainbrook for Android uses
+  Material Symbols. Lucide stays the icon set of the other three apps. The
+  musicindex website session keeps the map.
+- `scripts/copies.json` gives each copy that has a different name than its
+  asset. `compare` examines those copies too.
 
 ## Working Rules
 
@@ -47,7 +58,8 @@ These rules are advisory. musicindex ADR 0022 owns them.
 - Run `python3 scripts/check.py write` in the same commit as each change of a
   file. Then run `python3 scripts/check.py verify`.
 - Run `python3 scripts/preview.py` in the same commit as each change of an
-  icon or a brand file.
+  icon or a brand file. It writes `previews/icons.svg`, `previews/brand.svg`
+  and `previews/apps.svg`.
 - Keep `icons/lucide/LICENSE-LUCIDE` with the Lucide icons. Record each
   changed Lucide icon in `icons/CHANGES.md`.
 - Do not add a file under `brand/` without the permission of the operator.

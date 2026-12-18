@@ -5,7 +5,8 @@ Usage:
   check.py write              Write manifest.json from the files of this repository.
   check.py verify             Exit with 1 when a file differs from manifest.json.
   check.py compare DIR...     For each file in DIR that has the name of an asset,
-                              exit with 1 when its bytes differ from the asset.
+                              or a path of scripts/copies.json, exit with 1 when
+                              its bytes differ from the asset.
   check.py css FILE...        Exit with 1 when the CSS tokens of FILE differ from
                               tokens/tokens.json (musicindex ADR 0032 R-DOT-2 and
                               ADR 0029 R-SCALE-1), or when FILE has a free text size.
@@ -21,12 +22,16 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MANIFEST = os.path.join(ROOT, "manifest.json")
+# A copy with a different name than its asset, for example the AppIcon file of an
+# iPhone app (musicindex ADR 0147). The key is the end of the path of the copy.
+COPIES = os.path.join(ROOT, "scripts", "copies.json")
 FOLDERS = ("brand", "fonts", "icons", "tokens")
 LICENSES = {
     "brand": "All rights reserved (LICENSE)",
     "fonts": "SIL Open Font License 1.1 (fonts/figtree/OFL.txt)",
     "icons/lucide": "ISC, with MIT for the Feather-derived icons (icons/lucide/LICENSE-LUCIDE)",
     "icons/custom": "All rights reserved (LICENSE)",
+    "icons/map.json": "All rights reserved (LICENSE)",
     "tokens": "All rights reserved (LICENSE)",
 }
 
@@ -38,7 +43,7 @@ def sha256(path):
 
 def license_of(rel):
     for prefix in sorted(LICENSES, key=len, reverse=True):
-        if rel.startswith(prefix + "/"):
+        if rel == prefix or rel.startswith(prefix + "/"):
             return LICENSES[prefix]
     return "unknown"
 
@@ -141,13 +146,23 @@ def main():
         by_name = {}
         for rel, info in manifest.items():
             by_name.setdefault(os.path.basename(rel), []).append((rel, info["sha256"]))
+        renamed = json.load(open(COPIES, encoding="utf-8"))["renamed"]
         bad = 0
         for folder in sys.argv[2:]:
             for base, _, names in os.walk(folder):
                 for name in sorted(names):
+                    path = os.path.join(base, name)
+                    tail = [rel for rel in renamed if path.replace(os.sep, "/").endswith("/" + rel)]
+                    if tail:
+                        asset = renamed[tail[0]]
+                        if sha256(path) == manifest[asset]["sha256"]:
+                            print(f"same: {path} = {asset}")
+                        else:
+                            bad += 1
+                            print(f"differs: {path} is a copy of {asset} (scripts/copies.json), but has other bytes")
+                        continue
                     if name not in by_name:
                         continue
-                    path = os.path.join(base, name)
                     digest = sha256(path)
                     matches = [rel for rel, h in by_name[name] if h == digest]
                     if matches:

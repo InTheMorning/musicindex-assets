@@ -85,9 +85,39 @@ def brand_sheet():
     return "\n".join(parts)
 
 
+def apps_sheet():
+    """Draw each app icon of brand/ on dark and on light (musicindex ADR 0147 R-ASSETS-2)."""
+    apps = sorted(f[: -len("-icon-dark.svg")] for f in os.listdir(os.path.join(ROOT, "brand")) if f.endswith("-icon-dark.svg"))
+    cell, size, pad = 160, 112, 24
+    width, height = len(apps) * cell + 2 * pad, 2 * cell + pad + 40
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+        f'<rect width="{width}" height="{height}" rx="16" fill="{DARK["sidebar"]}"/>',
+        f'<text x="{pad}" y="{pad + 14}" font-family="{FONT}" font-size="16" font-weight="700" fill="{DARK["text"]}">'
+        f'App icons ({len(apps)})</text>',
+    ]
+    for i, app in enumerate(apps):
+        x = pad + i * cell
+        for j, variant in enumerate(("dark", "light")):
+            y = pad + 40 + j * cell
+            path = os.path.join(ROOT, "brand", f"{app}-icon-{variant}.svg")
+            if not os.path.exists(path):
+                continue
+            body, view = inner(open(path, encoding="utf-8").read())
+            # Each icon names its gradient "g". Give each copy its own id in the sheet.
+            uid = f"{app}-{variant}"
+            body = re.sub(r'id="([^"]+)"', lambda m: f'id="{uid}-{m.group(1)}"', body)
+            body = re.sub(r"url\(#([^)]+)\)", lambda m: f"url(#{uid}-{m.group(1)})", body)
+            parts.append(f'<svg x="{x + (cell - size) / 2}" y="{y}" width="{size}" height="{size}" viewBox="{view}">{body}</svg>')
+        parts.append(f'<text x="{x + cell / 2}" y="{height - pad + 4}" text-anchor="middle" font-family="{FONT}" '
+                     f'font-size="12" fill="{DARK["text-muted"]}">{html.escape(app)}</text>')
+    parts.append("</svg>")
+    return "\n".join(parts)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
-    for name, text in (("icons.svg", icon_sheet()), ("brand.svg", brand_sheet())):
+    for name, text in (("icons.svg", icon_sheet()), ("brand.svg", brand_sheet()), ("apps.svg", apps_sheet())):
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             f.write(text + "\n")
         print(f"previews/{name}")

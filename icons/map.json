@@ -1,0 +1,346 @@
+{
+  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected.",
+  "sets": {
+    "lucide": "Lucide 1.43.0: this site, Studio and HitIt",
+    "sf_symbol": "SF Symbols: Rainbrook",
+    "material": "Material Symbols: Rainbrook for Android"
+  },
+  "icons": [
+    {
+      "meaning": "play",
+      "lucide": "play",
+      "sf_symbol": "play.fill",
+      "material": "play_arrow",
+      "material_fill": true
+    },
+    {
+      "meaning": "play in the player",
+      "lucide": "play",
+      "sf_symbol": "play.circle.fill",
+      "material": null
+    },
+    {
+      "meaning": "pause",
+      "lucide": "pause",
+      "sf_symbol": null,
+      "material": "pause",
+      "material_fill": true
+    },
+    {
+      "meaning": "stop",
+      "lucide": "square",
+      "sf_symbol": "stop.circle.fill",
+      "material": "stop",
+      "material_fill": true
+    },
+    {
+      "meaning": "previous track",
+      "lucide": "skip-back",
+      "sf_symbol": "backward.end.fill",
+      "material": "skip_previous",
+      "material_fill": true
+    },
+    {
+      "meaning": "next track",
+      "lucide": "skip-forward",
+      "sf_symbol": "forward.end.fill",
+      "material": "skip_next",
+      "material_fill": true
+    },
+    {
+      "meaning": "go to the live position",
+      "lucide": null,
+      "sf_symbol": "forward.end",
+      "material": "skip_next",
+      "material_fill": false
+    },
+    {
+      "meaning": "go back 15 seconds",
+      "lucide": null,
+      "sf_symbol": "gobackward.15",
+      "material": "replay",
+      "material_fill": false
+    },
+    {
+      "meaning": "shuffle",
+      "lucide": "shuffle",
+      "sf_symbol": "shuffle",
+      "material": "shuffle",
+      "material_fill": false
+    },
+    {
+      "meaning": "now playing",
+      "lucide": "audio-lines",
+      "sf_symbol": "chart.bar.fill",
+      "material": "equalizer",
+      "material_fill": false
+    },
+    {
+      "meaning": "Up Next",
+      "lucide": "list-music",
+      "sf_symbol": "list.bullet",
+      "material": "queue_music",
+      "material_fill": false
+    },
+    {
+      "meaning": "play next",
+      "lucide": null,
+      "sf_symbol": "text.line.first.and.arrowtriangle.forward",
+      "material": null
+    },
+    {
+      "meaning": "add to Up Next",
+      "lucide": null,
+      "sf_symbol": "text.line.last.and.arrowtriangle.forward",
+      "material": null
+    },
+    {
+      "meaning": "close the player",
+      "lucide": "chevron-down",
+      "sf_symbol": "chevron.down",
+      "material": "keyboard_arrow_down",
+      "material_fill": false
+    },
+    {
+      "meaning": "boost",
+      "lucide": null,
+      "sf_symbol": "bolt.heart",
+      "material": null
+    },
+    {
+      "meaning": "boost is on",
+      "lucide": null,
+      "sf_symbol": "bolt.heart.fill",
+      "material": null
+    },
+    {
+      "meaning": "not in the Library",
+      "lucide": "circle-plus",
+      "sf_symbol": "plus.circle",
+      "material": "add_circle",
+      "material_fill": false,
+      "owner": "ADR 0126 R-LIBRARY-2"
+    },
+    {
+      "meaning": "in the Library",
+      "lucide": "circle-check",
+      "sf_symbol": "checkmark.circle",
+      "material": "check_circle",
+      "material_fill": false,
+      "owner": "ADR 0126 R-LIBRARY-2"
+    },
+    {
+      "meaning": "download queued",
+      "lucide": "circle-dashed",
+      "sf_symbol": "circle.dashed",
+      "material": null,
+      "owner": "ADR 0126 R-LIBRARY-2"
+    },
+    {
+      "meaning": "downloaded",
+      "lucide": "circle-arrow-down",
+      "sf_symbol": "arrow.down.circle.fill",
+      "material": "arrow_circle_down",
+      "material_fill": true,
+      "owner": "ADR 0126 R-LIBRARY-2"
+    },
+    {
+      "meaning": "download failed",
+      "lucide": "circle-alert",
+      "sf_symbol": "exclamationmark.circle",
+      "material": "error",
+      "material_fill": false,
+      "owner": "ADR 0126 R-LIBRARY-2"
+    },
+    {
+      "meaning": "download",
+      "lucide": null,
+      "sf_symbol": "arrow.down.circle",
+      "material": null
+    },
+    {
+      "meaning": "remove the download",
+      "lucide": null,
+      "sf_symbol": "arrow.down.circle.badge.xmark",
+      "material": null
+    },
+    {
+      "meaning": "Live tab",
+      "lucide": null,
+      "sf_symbol": "dot.radiowaves.left.and.right",
+      "material": "sensors",
+      "material_fill": "selected"
+    },
+    {
+      "meaning": "Library tab",
+      "lucide": null,
+      "sf_symbol": "square.stack",
+      "material": "library_music",
+      "material_fill": "selected"
+    },
+    {
+      "meaning": "Settings tab",
+      "lucide": "settings",
+      "sf_symbol": "gearshape",
+      "material": "settings",
+      "material_fill": "selected"
+    },
+    {
+      "meaning": "search",
+      "lucide": "search",
+      "sf_symbol": "magnifyingglass",
+      "material": "search",
+      "material_fill": "selected"
+    },
+    {
+      "meaning": "live audio",
+      "lucide": null,
+      "sf_symbol": null,
+      "material": "sensors",
+      "material_fill": false
+    },
+    {
+      "meaning": "station",
+      "lucide": "radio",
+      "sf_symbol": "radio",
+      "material": null
+    },
+    {
+      "meaning": "go back",
+      "lucide": "arrow-left",
+      "sf_symbol": null,
+      "material": "arrow_back",
+      "material_fill": false
+    },
+    {
+      "meaning": "open an item",
+      "lucide": "chevron-right",
+      "sf_symbol": "chevron.forward",
+      "material": null
+    },
+    {
+      "meaning": "open a settings row",
+      "lucide": null,
+      "sf_symbol": "chevron.right",
+      "material": "chevron_right",
+      "material_fill": false
+    },
+    {
+      "meaning": "more actions",
+      "lucide": "ellipsis",
+      "sf_symbol": "ellipsis",
+      "material": "more_vert",
+      "material_fill": false
+    },
+    {
+      "meaning": "station actions",
+      "lucide": null,
+      "sf_symbol": "ellipsis.circle",
+      "material": null
+    },
+    {
+      "meaning": "add",
+      "lucide": "plus",
+      "sf_symbol": "plus",
+      "material": "add",
+      "material_fill": false
+    },
+    {
+      "meaning": "clear the search",
+      "lucide": "circle-x",
+      "sf_symbol": "xmark.circle.fill",
+      "material": "close",
+      "material_fill": false
+    },
+    {
+      "meaning": "selected option",
+      "lucide": "check",
+      "sf_symbol": "checkmark",
+      "material": "check",
+      "material_fill": false
+    },
+    {
+      "meaning": "selected item",
+      "lucide": null,
+      "sf_symbol": "checkmark.circle.fill",
+      "material": null
+    },
+    {
+      "meaning": "item not selected",
+      "lucide": null,
+      "sf_symbol": "circle",
+      "material": null
+    },
+    {
+      "meaning": "drag to reorder",
+      "lucide": null,
+      "sf_symbol": "line.3.horizontal",
+      "material": "drag_handle",
+      "material_fill": false
+    },
+    {
+      "meaning": "sort",
+      "lucide": "arrow-up-down",
+      "sf_symbol": "arrow.up.arrow.down",
+      "material": "sort",
+      "material_fill": false
+    },
+    {
+      "meaning": "tile view",
+      "lucide": "grid-2x2",
+      "sf_symbol": "square.grid.2x2",
+      "material": null
+    },
+    {
+      "meaning": "share",
+      "lucide": "share-2",
+      "sf_symbol": "square.and.arrow.up",
+      "material": null
+    },
+    {
+      "meaning": "open a web page",
+      "lucide": "external-link",
+      "sf_symbol": "arrow.up.forward",
+      "material": null
+    },
+    {
+      "meaning": "open a support link",
+      "lucide": "external-link",
+      "sf_symbol": "arrow.up.right",
+      "material": null
+    },
+    {
+      "meaning": "link",
+      "lucide": "link",
+      "sf_symbol": null,
+      "material": "link",
+      "material_fill": false
+    },
+    {
+      "meaning": "private playlist",
+      "lucide": "lock",
+      "sf_symbol": null,
+      "material": "lock",
+      "material_fill": false
+    },
+    {
+      "meaning": "information",
+      "lucide": "info",
+      "sf_symbol": "info.circle",
+      "material": null
+    },
+    {
+      "meaning": "error",
+      "lucide": null,
+      "sf_symbol": "exclamationmark.circle.fill",
+      "material": null
+    },
+    {
+      "meaning": "warning",
+      "lucide": "triangle-alert",
+      "sf_symbol": "exclamationmark.triangle",
+      "material": "warning",
+      "material_fill": false
+    }
+  ]
+}
