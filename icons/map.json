@@ -62,6 +62,13 @@
       "material_fill": false
     },
     {
+      "meaning": "go forward 30 seconds",
+      "lucide": null,
+      "sf_symbol": "goforward.30",
+      "material": "forward_30",
+      "material_fill": false
+    },
+    {
       "meaning": "shuffle",
       "lucide": "shuffle",
       "sf_symbol": "shuffle",
