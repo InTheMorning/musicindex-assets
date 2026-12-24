@@ -22,7 +22,7 @@
     {
       "meaning": "pause",
       "lucide": "pause",
-      "sf_symbol": null,
+      "sf_symbol": "pause.circle.fill",
       "material": "pause",
       "material_fill": true
     },
