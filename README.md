@@ -15,7 +15,8 @@ musicindex-studio, HitIt, Rainbrook and Rainbrook for Android.
 | `fonts/figtree/` | Figtree: two `woff2` subsets for the web apps, four `ttf` weights for HitIt | SIL Open Font License 1.1 (`fonts/figtree/OFL.txt`) |
 | `icons/lucide/` | 82 Lucide 1.43.0 icons that the apps use, without changes | ISC, and MIT for the icons from Feather (`icons/lucide/LICENSE-LUCIDE`) |
 | `icons/custom/` | Icons that Lucide does not have: the RSS and Nostr badges | All rights reserved (`LICENSE`) |
-| `icons/map.json` | The Lucide, SF Symbol and Material Symbol name of each icon meaning. Names only, no symbol file | All rights reserved (`LICENSE`) |
+| `icons/material/` | `replay_15`: Material Symbols has no such icon, so it is made from `replay_10` and `replay_5` | Apache License 2.0 (`icons/material/LICENSE-MATERIAL`) |
+| `icons/map.json` | The Lucide, SF Symbol and Material Symbol name of each icon meaning. It holds names only | All rights reserved (`LICENSE`) |
 | `tokens/tokens.json` | The colors, the shapes, the font and the icon set of the apps | All rights reserved (`LICENSE`) |
 | `manifest.json` | The SHA-256 and the license of each file | All rights reserved (`LICENSE`) |
 

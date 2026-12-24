@@ -31,6 +31,7 @@ LICENSES = {
     "fonts": "SIL Open Font License 1.1 (fonts/figtree/OFL.txt)",
     "icons/lucide": "ISC, with MIT for the Feather-derived icons (icons/lucide/LICENSE-LUCIDE)",
     "icons/custom": "All rights reserved (LICENSE)",
+    "icons/material": "Apache License 2.0 (icons/material/LICENSE-MATERIAL)",
     "icons/map.json": "All rights reserved (LICENSE)",
     "tokens": "All rights reserved (LICENSE)",
 }

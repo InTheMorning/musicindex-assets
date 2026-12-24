@@ -5,7 +5,7 @@
 This repository holds the shared assets of five apps: musicindex.org,
 musicindex-studio, HitIt, Rainbrook and Rainbrook for Android. The assets are
 the brand files, the Figtree font, the Lucide icons of the apps, two custom
-icons, the icon map and the design tokens. It has no app code.
+icons, one changed Material icon, the icon map and the design tokens. It has no app code.
 
 The musicindex repository owns each rule about these assets. Its ADR 0022
 makes this repository the one place for the assets. Its ADR 0147 adds the two
@@ -45,7 +45,8 @@ no rule of its own.
   icon, so `compare` cannot examine that icon.
 - `icons/map.json` gives the Lucide name, the SF Symbol name and the Material
   Symbol name of each icon meaning (musicindex ADR 0147 R-ASSETS-3). It holds
-  names only. Rainbrook uses SF Symbols, and Rainbrook for Android uses
+  names only. The name `replay_15` is not in Material Symbols. It is the file
+  `icons/material/replay_15.svg` (R-ASSETS-3 item 7). Rainbrook uses SF Symbols, and Rainbrook for Android uses
   Material Symbols. Lucide stays the icon set of the other three apps. The
   musicindex website session keeps the map.
 - `scripts/copies.json` gives each copy that has a different name than its
@@ -65,7 +66,7 @@ These rules are advisory. musicindex ADR 0022 owns them.
 - Keep `icons/lucide/LICENSE-LUCIDE` with the Lucide icons. Record each
   changed Lucide icon in `icons/CHANGES.md`.
 - Do not add a file under `brand/` without the permission of the operator.
-- Each file is all rights reserved (`LICENSE`), except Figtree (OFL) and the
-  Lucide icons (ISC and MIT). Do not put a file with an open license in
+- Each file is all rights reserved (`LICENSE`), except Figtree (OFL), the
+  Lucide icons (ISC and MIT) and `icons/material/` (Apache-2.0). Do not put a file with an open license in
   another folder.
 - Write prose in ASD-STE100 Simplified Technical English.

@@ -36,15 +36,16 @@ def inner(svg_text):
 def icon_sheet():
     names = sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, "icons", "lucide")) if f.endswith(".svg"))
     custom = sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, "icons", "custom")) if f.endswith(".svg"))
+    material = sorted(f[:-4] for f in os.listdir(os.path.join(ROOT, "icons", "material")) if f.endswith(".svg"))
     cols, cell, size, pad = 8, 120, 48, 24
-    items = [("lucide", n) for n in names] + [("custom", n) for n in custom]
+    items = [("lucide", n) for n in names] + [("custom", n) for n in custom] + [("material", n) for n in material]
     rows = (len(items) + cols - 1) // cols
     width, height = cols * cell + 2 * pad, rows * cell + 2 * pad + 40
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
         f'<rect width="{width}" height="{height}" rx="16" fill="{DARK["sidebar"]}"/>',
         f'<text x="{pad}" y="{pad + 14}" font-family="{FONT}" font-size="16" font-weight="700" fill="{DARK["text"]}">'
-        f'Icons: Lucide 1.43.0 ({len(names)}) and custom ({len(custom)})</text>',
+        f'Icons: Lucide 1.43.0 ({len(names)}), custom ({len(custom)}) and Material ({len(material)})</text>',
     ]
     for i, (kind, name) in enumerate(items):
         x = pad + (i % cols) * cell
@@ -52,7 +53,7 @@ def icon_sheet():
         body, view = inner(open(os.path.join(ROOT, "icons", kind, name + ".svg"), encoding="utf-8").read())
         parts.append(f'<rect x="{x + 6}" y="{y + 4}" width="{cell - 12}" height="{cell - 12}" rx="12" fill="{DARK["surface"]}"/>')
         style = (f'fill="none" stroke="{DARK["text"]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
-                 if kind == "lucide" else "")
+                 if kind == "lucide" else f'color="{DARK["text"]}"')
         ix = x + (cell - size) / 2
         parts.append(f'<svg x="{ix}" y="{y + 18}" width="{size}" height="{size}" viewBox="{view}" {style}>{body}</svg>')
         label = html.escape(name if kind == "lucide" else name + " *")
