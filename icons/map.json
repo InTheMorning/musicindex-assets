@@ -336,6 +336,12 @@
       "material": null
     },
     {
+      "meaning": "write an email",
+      "lucide": null,
+      "sf_symbol": "envelope",
+      "material": null
+    },
+    {
       "meaning": "open a support link",
       "lucide": "external-link",
       "sf_symbol": "arrow.up.right",
@@ -360,6 +366,20 @@
       "lucide": "info",
       "sf_symbol": "info.circle",
       "material": null
+    },
+    {
+      "meaning": "report this content",
+      "lucide": null,
+      "sf_symbol": "exclamationmark.bubble",
+      "material": "feedback",
+      "material_fill": false
+    },
+    {
+      "meaning": "show explicit content",
+      "lucide": null,
+      "sf_symbol": "eye",
+      "material": "visibility",
+      "material_fill": false
     },
     {
       "meaning": "error",
