@@ -327,7 +327,7 @@
       "meaning": "share",
       "lucide": "share-2",
       "sf_symbol": "square.and.arrow.up",
-      "material": null
+      "material": "share"
     },
     {
       "meaning": "open a web page",
