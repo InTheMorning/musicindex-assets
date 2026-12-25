@@ -188,6 +188,14 @@
       "material_fill": false
     },
     {
+      "meaning": "Mark as Heard",
+      "lucide": null,
+      "sf_symbol": "ear",
+      "material": "hearing",
+      "material_fill": false,
+      "owner": "ADR 0155 R-NEW-10"
+    },
+    {
       "meaning": "remove from a playlist",
       "lucide": null,
       "sf_symbol": "minus.circle",
