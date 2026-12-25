@@ -93,7 +93,8 @@
       "meaning": "Songs of an episode",
       "lucide": null,
       "sf_symbol": "music.note.list",
-      "material": null,
+      "material": "music_note",
+      "material_fill": false,
       "owner": "Rainbrook ADR 0035"
     },
     {
