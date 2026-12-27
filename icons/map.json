@@ -108,7 +108,8 @@
       "meaning": "add to Up Next",
       "lucide": null,
       "sf_symbol": "text.line.last.and.arrowtriangle.forward",
-      "material": null
+      "material": "queue_music",
+      "material_fill": false
     },
     {
       "meaning": "close the player",
