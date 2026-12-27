@@ -122,7 +122,8 @@
       "meaning": "boost",
       "lucide": null,
       "sf_symbol": "bolt.heart",
-      "material": null
+      "material": "bolt",
+      "material_fill": false
     },
     {
       "meaning": "boost is on",
@@ -349,6 +350,38 @@
       "lucide": null,
       "sf_symbol": "checkmark.circle",
       "material": "check_circle",
+      "material_fill": false,
+      "owner": "ADR 0166 R-PAGEHEADER-1"
+    },
+    {
+      "meaning": "Add to Playlist",
+      "lucide": null,
+      "sf_symbol": "text.badge.plus",
+      "material": "playlist_add",
+      "material_fill": false,
+      "owner": "ADR 0166 R-PAGEHEADER-1"
+    },
+    {
+      "meaning": "Follow",
+      "lucide": null,
+      "sf_symbol": "plus",
+      "material": "add",
+      "material_fill": false,
+      "owner": "ADR 0166 R-PAGEHEADER-1"
+    },
+    {
+      "meaning": "Support links",
+      "lucide": null,
+      "sf_symbol": "link",
+      "material": "link",
+      "material_fill": false,
+      "owner": "ADR 0166 R-PAGEHEADER-1"
+    },
+    {
+      "meaning": "Copy RSS URL",
+      "lucide": null,
+      "sf_symbol": "doc.on.doc",
+      "material": "content_copy",
       "material_fill": false,
       "owner": "ADR 0166 R-PAGEHEADER-1"
     },
