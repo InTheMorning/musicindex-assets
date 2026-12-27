@@ -251,7 +251,8 @@
       "meaning": "station",
       "lucide": "radio",
       "sf_symbol": "radio",
-      "material": null
+      "material": "radio",
+      "material_fill": false
     },
     {
       "meaning": "go back",
