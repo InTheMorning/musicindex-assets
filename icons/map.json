@@ -86,8 +86,9 @@
       "meaning": "Up Next",
       "lucide": "list-music",
       "sf_symbol": "list.bullet",
-      "material": "queue_music",
-      "material_fill": false
+      "material": "format_list_bulleted",
+      "material_fill": false,
+      "owner": "Rainbrook for Android ADR 0012 R-LOOK-5"
     },
     {
       "meaning": "Songs of an episode",
