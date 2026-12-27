@@ -386,6 +386,22 @@
       "owner": "ADR 0166 R-PAGEHEADER-1"
     },
     {
+      "meaning": "notifications off, and the Settings row Notifications",
+      "lucide": null,
+      "sf_symbol": "bell",
+      "material": "notifications",
+      "material_fill": false,
+      "owner": "ADR 0172 R-PUSH-11"
+    },
+    {
+      "meaning": "notifications on",
+      "lucide": null,
+      "sf_symbol": "bell.fill",
+      "material": "notifications",
+      "material_fill": true,
+      "owner": "ADR 0172 R-PUSH-11"
+    },
+    {
       "meaning": "tile view",
       "lucide": "grid-2x2",
       "sf_symbol": "square.grid.2x2",
