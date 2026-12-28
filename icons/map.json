@@ -402,6 +402,22 @@
       "owner": "ADR 0172 R-PUSH-11"
     },
     {
+      "meaning": "add to My Stations",
+      "lucide": null,
+      "sf_symbol": "plus",
+      "material": "add",
+      "material_fill": false,
+      "owner": "ADR 0140 R-LIVETAB-5"
+    },
+    {
+      "meaning": "in My Stations",
+      "lucide": null,
+      "sf_symbol": "checkmark",
+      "material": "check",
+      "material_fill": false,
+      "owner": "ADR 0140 R-LIVETAB-5"
+    },
+    {
       "meaning": "tile view",
       "lucide": "grid-2x2",
       "sf_symbol": "square.grid.2x2",
