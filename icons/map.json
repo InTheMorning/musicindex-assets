@@ -1,5 +1,5 @@
 {
-  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols or Material Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift, and Rainbrook for Android in app/src/main/res/drawable/album_square.xml. Material Symbols has no icon for play next: Rainbrook for Android draws it in app/src/main/res/drawable/playlist_play_first_default.xml.",
+  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols or Material Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift, and Rainbrook for Android in app/src/main/res/drawable/album_square.xml. Rainbrook for Android draws play next and add to Up Next in app/src/main/res/drawable/queue_first.xml and queue_last.xml.",
   "sets": {
     "lucide": "Lucide 1.43.0: this site, Studio and HitIt",
     "sf_symbol": "SF Symbols: Rainbrook",
@@ -109,8 +109,7 @@
       "meaning": "add to Up Next",
       "lucide": null,
       "sf_symbol": "text.line.last.and.arrowtriangle.forward",
-      "material": "playlist_play",
-      "material_fill": false,
+      "material": null,
       "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 8: the operator selected the iPhone shape as the reference"
     },
     {
@@ -167,18 +166,18 @@
     {
       "meaning": "not in the Library",
       "lucide": "circle-plus",
-      "sf_symbol": "plus.circle",
-      "material": "add_circle",
+      "sf_symbol": "plus",
+      "material": "add",
       "material_fill": false,
-      "owner": "ADR 0126 R-LIBRARY-2"
+      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "in the Library",
       "lucide": "circle-check",
-      "sf_symbol": "checkmark.circle",
-      "material": "check_circle",
+      "sf_symbol": "checkmark",
+      "material": "check",
       "material_fill": false,
-      "owner": "ADR 0126 R-LIBRARY-2"
+      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "download queued",
@@ -190,23 +189,23 @@
     {
       "meaning": "downloaded",
       "lucide": "circle-arrow-down",
-      "sf_symbol": "arrow.down.circle.fill",
-      "material": "arrow_circle_down",
-      "material_fill": true,
-      "owner": "ADR 0126 R-LIBRARY-2"
+      "sf_symbol": "arrow.down",
+      "material": "arrow_downward",
+      "material_fill": false,
+      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "download failed",
       "lucide": "circle-alert",
-      "sf_symbol": "exclamationmark.circle",
-      "material": "error",
+      "sf_symbol": "exclamationmark",
+      "material": "priority_high",
       "material_fill": false,
-      "owner": "ADR 0126 R-LIBRARY-2"
+      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "download",
       "lucide": null,
-      "sf_symbol": "arrow.down.circle",
+      "sf_symbol": "arrow.down.to.line",
       "material": "download",
       "material_fill": false
     },
@@ -220,8 +219,8 @@
     {
       "meaning": "add to the Library",
       "lucide": null,
-      "sf_symbol": "plus.circle",
-      "material": "add_circle",
+      "sf_symbol": "plus",
+      "material": "add",
       "material_fill": false
     },
     {
