@@ -1,5 +1,5 @@
 {
-  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg.",
+  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift.",
   "sets": {
     "lucide": "Lucide 1.43.0: this site, Studio and HitIt",
     "sf_symbol": "SF Symbols: Rainbrook",
@@ -110,6 +110,34 @@
       "sf_symbol": "text.line.last.and.arrowtriangle.forward",
       "material": "queue_music",
       "material_fill": false
+    },
+    {
+      "meaning": "add a random album",
+      "lucide": null,
+      "sf_symbol": "dice",
+      "material": null,
+      "owner": "musicindex ADR 0171 R-QUEUELOOK-3"
+    },
+    {
+      "meaning": "more from the album",
+      "lucide": null,
+      "sf_symbol": null,
+      "material": null,
+      "owner": "musicindex ADR 0171 R-QUEUELOOK-3"
+    },
+    {
+      "meaning": "more from the artist",
+      "lucide": null,
+      "sf_symbol": "music.microphone",
+      "material": null,
+      "owner": "musicindex ADR 0171 R-QUEUELOOK-3"
+    },
+    {
+      "meaning": "History of the queue",
+      "lucide": null,
+      "sf_symbol": "clock.arrow.circlepath",
+      "material": null,
+      "owner": "musicindex ADR 0171 R-QUEUELOOK-3"
     },
     {
       "meaning": "close the player",
