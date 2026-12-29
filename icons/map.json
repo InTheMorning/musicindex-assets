@@ -1,5 +1,5 @@
 {
-  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols or Material Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift, and Rainbrook for Android in app/src/main/res/drawable/album_square.xml.",
+  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols or Material Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift, and Rainbrook for Android in app/src/main/res/drawable/album_square.xml. Material Symbols has no icon for play next: Rainbrook for Android draws it in app/src/main/res/drawable/playlist_play_first_default.xml.",
   "sets": {
     "lucide": "Lucide 1.43.0: this site, Studio and HitIt",
     "sf_symbol": "SF Symbols: Rainbrook",
@@ -102,14 +102,16 @@
       "meaning": "play next",
       "lucide": null,
       "sf_symbol": "text.line.first.and.arrowtriangle.forward",
-      "material": null
+      "material": null,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 8: the operator selected the iPhone shape as the reference"
     },
     {
       "meaning": "add to Up Next",
       "lucide": null,
       "sf_symbol": "text.line.last.and.arrowtriangle.forward",
-      "material": "queue_music",
-      "material_fill": false
+      "material": "playlist_play",
+      "material_fill": false,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 8: the operator selected the iPhone shape as the reference"
     },
     {
       "meaning": "add a random album",
