@@ -1,5 +1,5 @@
 {
-  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols or Material Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift, and Rainbrook for Android in app/src/main/res/drawable/album_square.xml. Rainbrook for Android draws play next and add to Up Next in app/src/main/res/drawable/queue_first.xml and queue_last.xml.",
+  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols or Material Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift, and Rainbrook for Android in app/src/main/res/drawable/album_square.xml. Rainbrook for Android draws play next and add to Up Next in app/src/main/res/drawable/queue_first.xml and queue_last.xml. Each removal shows the symbol of its place with a slash. Rainbrook draws the slash at run time in Rainbrook/ActionLabel.swift: arrow.down.to.line for the download, square.stack for the Library, music.note.list for a playlist and list.bullet for the queue (Rainbrook/Core/ActionGlyph.swift). Rainbrook for Android draws library_off.xml, playlist_off.xml and queue_off.xml in app/src/main/res/drawable/, and uses the Material Symbol file_download_off for the download.",
   "sets": {
     "lucide": "Lucide 1.43.0: this site, Studio and HitIt",
     "sf_symbol": "SF Symbols: Rainbrook",
@@ -212,9 +212,10 @@
     {
       "meaning": "remove the download",
       "lucide": null,
-      "sf_symbol": "arrow.down.circle.badge.xmark",
+      "sf_symbol": null,
       "material": "file_download_off",
-      "material_fill": false
+      "material_fill": false,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
     },
     {
       "meaning": "add to the Library",
@@ -226,9 +227,9 @@
     {
       "meaning": "remove from the Library",
       "lucide": null,
-      "sf_symbol": "trash",
-      "material": "delete",
-      "material_fill": false
+      "sf_symbol": null,
+      "material": null,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
     },
     {
       "meaning": "Mark as Heard",
@@ -241,9 +242,16 @@
     {
       "meaning": "remove from a playlist",
       "lucide": null,
-      "sf_symbol": "minus.circle",
-      "material": "do_not_disturb_on",
-      "material_fill": false
+      "sf_symbol": null,
+      "material": null,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
+    },
+    {
+      "meaning": "remove from the queue",
+      "lucide": null,
+      "sf_symbol": null,
+      "material": null,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
     },
     {
       "meaning": "Live tab",
