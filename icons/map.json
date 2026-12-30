@@ -433,6 +433,33 @@
       "material_fill": false
     },
     {
+      "meaning": "Play in the menu of a playlist row",
+      "shape": "triangle that points to the right",
+      "lucide": null,
+      "sf_symbol": null,
+      "material": "play_arrow",
+      "material_fill": false,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-2 item 3"
+    },
+    {
+      "meaning": "Move up in a playlist",
+      "shape": "arrow that points up",
+      "lucide": null,
+      "sf_symbol": null,
+      "material": "arrow_upward",
+      "material_fill": false,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-2 item 3"
+    },
+    {
+      "meaning": "Move down in a playlist",
+      "shape": "arrow that points down, with no line",
+      "lucide": null,
+      "sf_symbol": null,
+      "material": "arrow_downward",
+      "material_fill": false,
+      "owner": "musicindex ADR 0154 R-SLIDEICON-2 item 3"
+    },
+    {
       "meaning": "sort",
       "shape": "arrow up and arrow down, or lines of decreasing length",
       "lucide": "arrow-up-down",
