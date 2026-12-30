@@ -3,10 +3,14 @@
 
 Usage:
   check.py write              Write manifest.json from the files of this repository.
-  check.py verify             Exit with 1 when a file differs from manifest.json.
+  check.py verify             Exit with 1 when a file differs from manifest.json, or
+                              when an entry of icons/map.json has no shape.
   check.py compare DIR...     For each file in DIR that has the name of an asset,
                               or a path of scripts/copies.json, exit with 1 when
-                              its bytes differ from the asset.
+                              its bytes differ from the asset. For a folder that
+                              holds the drawables of Rainbrook for Android, also
+                              exit with 1 when a Material name or a drawing of
+                              icons/map.json has no file there.
   check.py css FILE...        Exit with 1 when the CSS tokens of FILE differ from
                               tokens/tokens.json (musicindex ADR 0032 R-DOT-2 and
                               ADR 0029 R-SCALE-1), or when FILE has a free text size.
@@ -25,6 +29,9 @@ MANIFEST = os.path.join(ROOT, "manifest.json")
 # A copy with a different name than its asset, for example the AppIcon file of an
 # iPhone app (musicindex ADR 0147). The key is the end of the path of the copy.
 COPIES = os.path.join(ROOT, "scripts", "copies.json")
+MAP = os.path.join(ROOT, "icons", "map.json")
+# The folder of the Material icons and the drawings of Rainbrook for Android.
+DRAWABLES = "app/src/main/res/drawable"
 FOLDERS = ("brand", "fonts", "icons", "tokens")
 LICENSES = {
     "brand": "All rights reserved (LICENSE)",
@@ -73,6 +80,32 @@ def holds(folder, rel):
         if full[-n:] == parts[:n]:
             return True
     return bool(parts) and os.path.isdir(os.path.join(folder, parts[0]))
+
+
+def no_shape(icons):
+    """Give the meaning of each entry that has no shape (musicindex ADR 0148 R-UICHECK-10)."""
+    return [icon["meaning"] for icon in icons if not str(icon.get("shape") or "").strip()]
+
+
+def android_files(icon):
+    """Give the drawable files of Rainbrook for Android for one entry of icons/map.json."""
+    files = [icon["android_drawing"]] if icon.get("android_drawing") else []
+    if icon.get("material"):
+        fill = icon.get("material_fill")
+        if fill is not True:
+            files.append(icon["material"] + "_default.xml")
+        if fill in (True, "selected"):
+            files.append(icon["material"] + "_fill1.xml")
+    return files
+
+
+def drawables(folder):
+    """Give the drawable folder of Rainbrook for Android that folder is or holds, or None."""
+    full = os.path.abspath(folder)
+    if full.replace(os.sep, "/").endswith("/" + DRAWABLES):
+        return full
+    path = os.path.join(full, *DRAWABLES.split("/"))
+    return path if os.path.isdir(path) else None
 
 
 def css_values(text, name):
@@ -156,6 +189,12 @@ def main():
         if bad:
             print("Run `scripts/check.py write` in the same commit as the change of the asset.")
             sys.exit(1)
+        empty = no_shape(json.load(open(MAP, encoding="utf-8"))["icons"])
+        for meaning in empty:
+            print(f"no shape: icons/map.json, {meaning}")
+        if empty:
+            print("musicindex ADR 0148 R-UICHECK-10: write the shape of the icon in words in the field shape.")
+            sys.exit(1)
         print(f"{len(now)} files agree with manifest.json")
         return
     if cmd == "compare":
@@ -163,8 +202,15 @@ def main():
         for rel, info in manifest.items():
             by_name.setdefault(os.path.basename(rel), []).append((rel, info["sha256"]))
         renamed = json.load(open(COPIES, encoding="utf-8"))["renamed"]
-        bad = 0
+        icons = json.load(open(MAP, encoding="utf-8"))["icons"]
+        bad = no_file = 0
         for folder in sys.argv[2:]:
+            drawable = drawables(folder)
+            for icon in icons if drawable else []:
+                for name in android_files(icon):
+                    if not os.path.isfile(os.path.join(drawable, name)):
+                        no_file += 1
+                        print(f"no file: {drawable} has no {name} for the meaning {icon['meaning']!r} of icons/map.json")
             expected = [rel for rel in renamed if holds(folder, rel)]
             found = set()
             for base, _, names in os.walk(folder):
@@ -197,6 +243,9 @@ def main():
         if bad:
             print("musicindex ADR 0147 R-ASSETS-4: copy the asset from musicindex-assets to the path of the app, or")
             print("change the asset or scripts/copies.json through a musicindex decision record.")
+        if no_file:
+            print("musicindex ADR 0148 R-UICHECK-10: correct the name in icons/map.json, or add the file to the app.")
+        if bad or no_file:
             sys.exit(1)
         return
     print(__doc__)

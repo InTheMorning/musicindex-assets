@@ -44,8 +44,9 @@ no rule of its own.
   Rainbrook for Android converts the mark into the vector XML of its adaptive
   icon, so `compare` cannot examine that icon.
 - `icons/map.json` gives the Lucide name, the SF Symbol name and the Material
-  Symbol name of each icon meaning (musicindex ADR 0147 R-ASSETS-3). It holds
-  names only. The name `replay_15` is not in Material Symbols. It is the file
+  Symbol name of each icon meaning (musicindex ADR 0147 R-ASSETS-3). It also gives
+  the shape in words and each drawing of the two phone apps (musicindex ADR 0148
+  R-UICHECK-10). It holds no rule. The name `replay_15` is not in Material Symbols. It is the file
   `icons/material/replay_15.svg` (R-ASSETS-3 item 7). Rainbrook uses SF Symbols, and Rainbrook for Android uses
   Material Symbols. Lucide stays the icon set of the other three apps. The
   musicindex website session keeps the map.
@@ -60,6 +61,11 @@ These rules are advisory. musicindex ADR 0022 owns them.
   file. Then run `python3 scripts/check.py verify`.
 - Run `python3 scripts/test_check.py` after each change of `scripts/check.py`
   or `scripts/copies.json` (musicindex ADR 0147 R-ASSETS-4).
+- After a change of `icons/map.json`, run `python3 scripts/check.py compare
+  ../rainbrook-android`. It finds a Material name or a drawing with no file.
+- For each new or changed entry of `icons/map.json`, write a sheet with
+  `scripts/icon_map_sheet.py`. Compare each picture with the field `shape`
+  (musicindex ADR 0148 R-UICHECK-10 item 3).
 - Run `python3 scripts/preview.py` in the same commit as each change of an
   icon or a brand file. It writes `previews/icons.svg`, `previews/brand.svg`
   and `previews/apps.svg`.

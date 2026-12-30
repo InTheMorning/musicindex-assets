@@ -1,5 +1,5 @@
 {
-  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. The album icon is not in SF Symbols or Material Symbols: Rainbrook draws it in Rainbrook/AlbumIcon.swift, and Rainbrook for Android in app/src/main/res/drawable/album_square.xml. Rainbrook for Android draws play next and add to Up Next in app/src/main/res/drawable/queue_first.xml and queue_last.xml. Each removal shows the symbol of its place with a slash. Rainbrook draws the slash at run time in Rainbrook/ActionLabel.swift: arrow.down.to.line for the download, square.stack for the Library, music.note.list for a playlist and list.bullet for the queue (Rainbrook/Core/ActionGlyph.swift). Rainbrook for Android draws library_off.xml, playlist_off.xml and queue_off.xml in app/src/main/res/drawable/, and uses the Material Symbol file_download_off for the download.",
+  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names and shapes only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. shape: the shape that each icon of the meaning has, in words (musicindex ADR 0148 R-UICHECK-10). rainbrook_drawing: Rainbrook draws the icon, from this file or from this SF Symbol with a slash (Rainbrook/Core/ActionGlyph.swift). android_drawing: Rainbrook for Android draws the icon, in this file of app/src/main/res/drawable/.",
   "sets": {
     "lucide": "Lucide 1.43.0: this site, Studio and HitIt",
     "sf_symbol": "SF Symbols: Rainbrook",
@@ -8,6 +8,7 @@
   "icons": [
     {
       "meaning": "play",
+      "shape": "triangle that points to the right",
       "lucide": "play",
       "sf_symbol": "play.fill",
       "material": "play_arrow",
@@ -15,12 +16,14 @@
     },
     {
       "meaning": "play in the player",
+      "shape": "triangle that points to the right, with or without a filled circle",
       "lucide": "play",
       "sf_symbol": "play.circle.fill",
       "material": null
     },
     {
       "meaning": "pause",
+      "shape": "two vertical bars, with or without a filled circle",
       "lucide": "pause",
       "sf_symbol": "pause.circle.fill",
       "material": "pause",
@@ -28,6 +31,7 @@
     },
     {
       "meaning": "stop",
+      "shape": "square, with or without a filled circle",
       "lucide": "square",
       "sf_symbol": "stop.circle.fill",
       "material": "stop",
@@ -35,6 +39,7 @@
     },
     {
       "meaning": "previous track",
+      "shape": "triangle that points to the left, with a vertical bar at its left side",
       "lucide": "skip-back",
       "sf_symbol": "backward.end.fill",
       "material": "skip_previous",
@@ -42,6 +47,7 @@
     },
     {
       "meaning": "next track",
+      "shape": "triangle that points to the right, with a vertical bar at its right side",
       "lucide": "skip-forward",
       "sf_symbol": "forward.end.fill",
       "material": "skip_next",
@@ -49,6 +55,7 @@
     },
     {
       "meaning": "go to the live position",
+      "shape": "outlined or filled triangle that points to the right, with a vertical bar at its right side",
       "lucide": null,
       "sf_symbol": "forward.end",
       "material": "skip_next",
@@ -56,6 +63,7 @@
     },
     {
       "meaning": "go back 15 seconds",
+      "shape": "circular arrow that turns counterclockwise, with the number 15",
       "lucide": null,
       "sf_symbol": "gobackward.15",
       "material": "replay_15",
@@ -63,6 +71,7 @@
     },
     {
       "meaning": "go forward 30 seconds",
+      "shape": "circular arrow that turns clockwise, with the number 30",
       "lucide": null,
       "sf_symbol": "goforward.30",
       "material": "forward_30",
@@ -70,6 +79,7 @@
     },
     {
       "meaning": "shuffle",
+      "shape": "two arrows that cross and point to the right",
       "lucide": "shuffle",
       "sf_symbol": "shuffle",
       "material": "shuffle",
@@ -77,6 +87,7 @@
     },
     {
       "meaning": "now playing",
+      "shape": "vertical bars of different heights",
       "lucide": "audio-lines",
       "sf_symbol": "chart.bar.fill",
       "material": "equalizer",
@@ -84,6 +95,7 @@
     },
     {
       "meaning": "Up Next",
+      "shape": "list, with or without a music note",
       "lucide": "list-music",
       "sf_symbol": "list.bullet",
       "material": "format_list_bulleted",
@@ -92,6 +104,7 @@
     },
     {
       "meaning": "Songs of an episode",
+      "shape": "music note, with or without a list",
       "lucide": null,
       "sf_symbol": "music.note.list",
       "material": "music_note",
@@ -100,20 +113,25 @@
     },
     {
       "meaning": "play next",
+      "shape": "list with a play mark at the top left",
       "lucide": null,
       "sf_symbol": "text.line.first.and.arrowtriangle.forward",
       "material": null,
+      "android_drawing": "queue_first.xml",
       "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 8: the operator selected the iPhone shape as the reference"
     },
     {
       "meaning": "add to Up Next",
+      "shape": "list with a play mark at the bottom left",
       "lucide": null,
       "sf_symbol": "text.line.last.and.arrowtriangle.forward",
       "material": null,
+      "android_drawing": "queue_last.xml",
       "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 8: the operator selected the iPhone shape as the reference"
     },
     {
       "meaning": "add a random album",
+      "shape": "die with dots",
       "lucide": null,
       "sf_symbol": "dice",
       "material": "casino",
@@ -122,13 +140,17 @@
     },
     {
       "meaning": "more from the album",
+      "shape": "disc in a square",
       "lucide": null,
       "sf_symbol": null,
       "material": null,
+      "rainbrook_drawing": "Rainbrook/AlbumIcon.swift",
+      "android_drawing": "album_square.xml",
       "owner": "musicindex ADR 0171 R-QUEUELOOK-3"
     },
     {
       "meaning": "more from the artist",
+      "shape": "microphone, or a person with a music note",
       "lucide": null,
       "sf_symbol": "music.microphone",
       "material": "artist",
@@ -137,6 +159,7 @@
     },
     {
       "meaning": "History of the queue",
+      "shape": "clock with a circular arrow that turns counterclockwise",
       "lucide": null,
       "sf_symbol": "clock.arrow.circlepath",
       "material": "history",
@@ -145,6 +168,7 @@
     },
     {
       "meaning": "close the player",
+      "shape": "angle that points down",
       "lucide": "chevron-down",
       "sf_symbol": "chevron.down",
       "material": "keyboard_arrow_down",
@@ -152,6 +176,7 @@
     },
     {
       "meaning": "boost",
+      "shape": "lightning bolt, with or without a heart",
       "lucide": null,
       "sf_symbol": "bolt.heart",
       "material": "bolt",
@@ -159,12 +184,14 @@
     },
     {
       "meaning": "boost is on",
+      "shape": "filled heart with a lightning bolt",
       "lucide": null,
       "sf_symbol": "bolt.heart.fill",
       "material": null
     },
     {
       "meaning": "not in the Library",
+      "shape": "plus. In HitIt, a plus in a circle",
       "lucide": "circle-plus",
       "sf_symbol": "plus",
       "material": "add",
@@ -173,6 +200,7 @@
     },
     {
       "meaning": "in the Library",
+      "shape": "check mark. In HitIt, a check mark in a circle",
       "lucide": "circle-check",
       "sf_symbol": "checkmark",
       "material": "check",
@@ -181,6 +209,7 @@
     },
     {
       "meaning": "download queued",
+      "shape": "dashed circle",
       "lucide": "circle-dashed",
       "sf_symbol": "circle.dashed",
       "material": null,
@@ -188,6 +217,7 @@
     },
     {
       "meaning": "downloaded",
+      "shape": "arrow that points down, with no line. In HitIt, the arrow is in a circle",
       "lucide": "circle-arrow-down",
       "sf_symbol": "arrow.down",
       "material": "arrow_downward",
@@ -196,6 +226,7 @@
     },
     {
       "meaning": "download failed",
+      "shape": "exclamation mark. In HitIt, the mark is in a circle",
       "lucide": "circle-alert",
       "sf_symbol": "exclamationmark",
       "material": "priority_high",
@@ -204,6 +235,7 @@
     },
     {
       "meaning": "download",
+      "shape": "arrow that points down to a line or a tray",
       "lucide": null,
       "sf_symbol": "arrow.down.to.line",
       "material": "download",
@@ -211,14 +243,17 @@
     },
     {
       "meaning": "remove the download",
+      "shape": "arrow that points down to a line or a tray, with a slash",
       "lucide": null,
       "sf_symbol": null,
       "material": "file_download_off",
       "material_fill": false,
+      "rainbrook_drawing": "arrow.down.to.line with a slash",
       "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
     },
     {
       "meaning": "add to the Library",
+      "shape": "plus",
       "lucide": null,
       "sf_symbol": "plus",
       "material": "add",
@@ -226,13 +261,17 @@
     },
     {
       "meaning": "remove from the Library",
+      "shape": "symbol of the Library tab, with a slash",
       "lucide": null,
       "sf_symbol": null,
       "material": null,
+      "rainbrook_drawing": "square.stack with a slash",
+      "android_drawing": "library_off.xml",
       "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
     },
     {
       "meaning": "Mark as Heard",
+      "shape": "ear",
       "lucide": null,
       "sf_symbol": "ear",
       "material": "hearing",
@@ -241,20 +280,27 @@
     },
     {
       "meaning": "remove from a playlist",
+      "shape": "list with a music note, with a slash",
       "lucide": null,
       "sf_symbol": null,
       "material": null,
+      "rainbrook_drawing": "music.note.list with a slash",
+      "android_drawing": "playlist_off.xml",
       "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
     },
     {
       "meaning": "remove from the queue",
+      "shape": "list with round marks, with a slash",
       "lucide": null,
       "sf_symbol": null,
       "material": null,
+      "rainbrook_drawing": "list.bullet with a slash",
+      "android_drawing": "queue_off.xml",
       "owner": "musicindex ADR 0154 R-SLIDEICON-1 item 9"
     },
     {
       "meaning": "Live tab",
+      "shape": "dot with radio waves at its left side and its right side",
       "lucide": null,
       "sf_symbol": "dot.radiowaves.left.and.right",
       "material": "sensors",
@@ -262,6 +308,7 @@
     },
     {
       "meaning": "Library tab",
+      "shape": "stack of squares, with or without a music note",
       "lucide": null,
       "sf_symbol": "square.stack",
       "material": "library_music",
@@ -269,6 +316,7 @@
     },
     {
       "meaning": "Settings tab",
+      "shape": "gear",
       "lucide": "settings",
       "sf_symbol": "gearshape",
       "material": "settings",
@@ -276,6 +324,7 @@
     },
     {
       "meaning": "search",
+      "shape": "magnifying glass",
       "lucide": "search",
       "sf_symbol": "magnifyingglass",
       "material": "search",
@@ -283,6 +332,7 @@
     },
     {
       "meaning": "live audio",
+      "shape": "dot with radio waves at its left side and its right side",
       "lucide": null,
       "sf_symbol": null,
       "material": "sensors",
@@ -290,6 +340,7 @@
     },
     {
       "meaning": "station",
+      "shape": "radio receiver, or a dot with radio waves in Lucide",
       "lucide": "radio",
       "sf_symbol": "radio",
       "material": "radio",
@@ -297,6 +348,7 @@
     },
     {
       "meaning": "go back",
+      "shape": "arrow that points to the left",
       "lucide": "arrow-left",
       "sf_symbol": null,
       "material": "arrow_back",
@@ -304,12 +356,14 @@
     },
     {
       "meaning": "open an item",
+      "shape": "angle that points to the right",
       "lucide": "chevron-right",
       "sf_symbol": "chevron.forward",
       "material": null
     },
     {
       "meaning": "open a settings row",
+      "shape": "angle that points to the right",
       "lucide": null,
       "sf_symbol": "chevron.right",
       "material": "chevron_right",
@@ -317,6 +371,7 @@
     },
     {
       "meaning": "more actions",
+      "shape": "three dots in a row or a column",
       "lucide": "ellipsis",
       "sf_symbol": "ellipsis",
       "material": "more_vert",
@@ -324,12 +379,14 @@
     },
     {
       "meaning": "station actions",
+      "shape": "three dots in a circle",
       "lucide": null,
       "sf_symbol": "ellipsis.circle",
       "material": null
     },
     {
       "meaning": "add",
+      "shape": "plus",
       "lucide": "plus",
       "sf_symbol": "plus",
       "material": "add",
@@ -337,6 +394,7 @@
     },
     {
       "meaning": "clear the search",
+      "shape": "cross, with or without a circle",
       "lucide": "circle-x",
       "sf_symbol": "xmark.circle.fill",
       "material": "close",
@@ -344,6 +402,7 @@
     },
     {
       "meaning": "selected option",
+      "shape": "check mark",
       "lucide": "check",
       "sf_symbol": "checkmark",
       "material": "check",
@@ -351,6 +410,7 @@
     },
     {
       "meaning": "selected item",
+      "shape": "check mark in a filled circle",
       "lucide": null,
       "sf_symbol": "checkmark.circle.fill",
       "material": "check_circle",
@@ -358,6 +418,7 @@
     },
     {
       "meaning": "item not selected",
+      "shape": "empty circle",
       "lucide": null,
       "sf_symbol": "circle",
       "material": "radio_button_unchecked",
@@ -365,6 +426,7 @@
     },
     {
       "meaning": "drag to reorder",
+      "shape": "two or three horizontal lines of the same length",
       "lucide": null,
       "sf_symbol": "line.3.horizontal",
       "material": "drag_handle",
@@ -372,6 +434,7 @@
     },
     {
       "meaning": "sort",
+      "shape": "arrow up and arrow down, or lines of decreasing length",
       "lucide": "arrow-up-down",
       "sf_symbol": "arrow.up.arrow.down",
       "material": "sort",
@@ -379,6 +442,7 @@
     },
     {
       "meaning": "Reverse order",
+      "shape": "arrow up and arrow down",
       "lucide": null,
       "sf_symbol": "arrow.up.arrow.down",
       "material": "swap_vert",
@@ -387,6 +451,7 @@
     },
     {
       "meaning": "Select",
+      "shape": "check mark in an outlined circle",
       "lucide": null,
       "sf_symbol": "checkmark.circle",
       "material": "check_circle",
@@ -395,6 +460,7 @@
     },
     {
       "meaning": "Add to Playlist",
+      "shape": "list with a plus",
       "lucide": null,
       "sf_symbol": "text.badge.plus",
       "material": "playlist_add",
@@ -403,6 +469,7 @@
     },
     {
       "meaning": "Follow",
+      "shape": "plus",
       "lucide": null,
       "sf_symbol": "plus",
       "material": "add",
@@ -411,6 +478,7 @@
     },
     {
       "meaning": "Support links",
+      "shape": "chain link",
       "lucide": null,
       "sf_symbol": "link",
       "material": "link",
@@ -419,6 +487,7 @@
     },
     {
       "meaning": "Copy RSS URL",
+      "shape": "two sheets, one in front of the other",
       "lucide": null,
       "sf_symbol": "doc.on.doc",
       "material": "content_copy",
@@ -427,6 +496,7 @@
     },
     {
       "meaning": "notifications off, and the Settings row Notifications",
+      "shape": "outlined bell",
       "lucide": null,
       "sf_symbol": "bell",
       "material": "notifications",
@@ -435,6 +505,7 @@
     },
     {
       "meaning": "notifications on",
+      "shape": "filled bell",
       "lucide": null,
       "sf_symbol": "bell.fill",
       "material": "notifications",
@@ -443,6 +514,7 @@
     },
     {
       "meaning": "add to My Stations",
+      "shape": "plus",
       "lucide": null,
       "sf_symbol": "plus",
       "material": "add",
@@ -451,6 +523,7 @@
     },
     {
       "meaning": "in My Stations",
+      "shape": "check mark",
       "lucide": null,
       "sf_symbol": "checkmark",
       "material": "check",
@@ -459,36 +532,42 @@
     },
     {
       "meaning": "tile view",
+      "shape": "four squares in two rows",
       "lucide": "grid-2x2",
       "sf_symbol": "square.grid.2x2",
       "material": null
     },
     {
       "meaning": "share",
+      "shape": "square with an arrow that points up, or three points with two lines",
       "lucide": "share-2",
       "sf_symbol": "square.and.arrow.up",
       "material": "share"
     },
     {
       "meaning": "open a web page",
+      "shape": "arrow that points up and to the right, with or without a square",
       "lucide": "external-link",
       "sf_symbol": "arrow.up.forward",
       "material": null
     },
     {
       "meaning": "write an email",
+      "shape": "envelope",
       "lucide": null,
       "sf_symbol": "envelope",
       "material": null
     },
     {
       "meaning": "open a support link",
+      "shape": "arrow that points up and to the right, with or without a square",
       "lucide": "external-link",
       "sf_symbol": "arrow.up.right",
       "material": null
     },
     {
       "meaning": "link",
+      "shape": "chain link",
       "lucide": "link",
       "sf_symbol": null,
       "material": "link",
@@ -496,6 +575,7 @@
     },
     {
       "meaning": "private playlist",
+      "shape": "closed padlock",
       "lucide": "lock",
       "sf_symbol": null,
       "material": "lock",
@@ -503,12 +583,14 @@
     },
     {
       "meaning": "information",
+      "shape": "letter i in a circle",
       "lucide": "info",
       "sf_symbol": "info.circle",
       "material": null
     },
     {
       "meaning": "report this content",
+      "shape": "speech bubble with an exclamation mark",
       "lucide": null,
       "sf_symbol": "exclamationmark.bubble",
       "material": "feedback",
@@ -516,6 +598,7 @@
     },
     {
       "meaning": "show explicit content",
+      "shape": "eye",
       "lucide": null,
       "sf_symbol": "eye",
       "material": "visibility",
@@ -523,12 +606,14 @@
     },
     {
       "meaning": "error",
+      "shape": "exclamation mark in a filled circle",
       "lucide": null,
       "sf_symbol": "exclamationmark.circle.fill",
       "material": null
     },
     {
       "meaning": "warning",
+      "shape": "triangle with an exclamation mark",
       "lucide": "triangle-alert",
       "sf_symbol": "exclamationmark.triangle",
       "material": "warning",
