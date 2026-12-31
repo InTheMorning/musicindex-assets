@@ -1,5 +1,5 @@
 {
-  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names and shapes only, no rule. A record such as ADR 0126 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. shape: the shape that each icon of the meaning has, in words (musicindex ADR 0148 R-UICHECK-10). rainbrook_drawing: Rainbrook draws the icon, from this file or from this SF Symbol with a slash (Rainbrook/Core/ActionGlyph.swift). android_drawing: Rainbrook for Android draws the icon, in this file of app/src/main/res/drawable/.",
+  "about": "The icon map of musicindex ADR 0147 R-ASSETS-3. Names and shapes only, no rule. A record such as ADR 0179 owns the icon of a meaning. null: no app uses an icon of that set for the meaning. material_fill: true for the filled style, \"selected\" for the filled style only when the tab is selected. The Material name replay_15 is not in Material Symbols: it is the file icons/material/replay_15.svg. shape: the shape that each icon of the meaning has, in words (musicindex ADR 0148 R-UICHECK-10). rainbrook_drawing: Rainbrook draws the icon, from this file or from this SF Symbol with a slash (Rainbrook/Core/ActionGlyph.swift). android_drawing: Rainbrook for Android draws the icon, in this file of app/src/main/res/drawable/.",
   "sets": {
     "lucide": "Lucide 1.43.0: this site, Studio and HitIt",
     "sf_symbol": "SF Symbols: Rainbrook",
@@ -196,16 +196,16 @@
       "sf_symbol": "plus",
       "material": "add",
       "material_fill": false,
-      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
+      "owner": "ADR 0179 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "in the Library",
-      "shape": "check mark. In HitIt, a check mark in a circle",
+      "shape": "stack of squares, with or without a music note. In HitIt, a check mark in a circle",
       "lucide": "circle-check",
-      "sf_symbol": "checkmark",
-      "material": "check",
-      "material_fill": false,
-      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
+      "sf_symbol": "square.stack.fill",
+      "material": "library_music",
+      "material_fill": true,
+      "owner": "ADR 0179 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "download queued",
@@ -213,7 +213,7 @@
       "lucide": "circle-dashed",
       "sf_symbol": "circle.dashed",
       "material": null,
-      "owner": "ADR 0126 R-LIBRARY-2"
+      "owner": "ADR 0179 R-LIBRARY-2"
     },
     {
       "meaning": "downloaded",
@@ -222,7 +222,7 @@
       "sf_symbol": "arrow.down",
       "material": "arrow_downward",
       "material_fill": false,
-      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
+      "owner": "ADR 0179 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "download failed",
@@ -231,7 +231,7 @@
       "sf_symbol": "exclamationmark",
       "material": "priority_high",
       "material_fill": false,
-      "owner": "ADR 0126 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
+      "owner": "ADR 0179 R-LIBRARY-2. ADR 0154 R-GLYPH-2 for the phone apps"
     },
     {
       "meaning": "download",
@@ -496,12 +496,39 @@
     },
     {
       "meaning": "Follow",
-      "shape": "plus",
+      "shape": "person with a plus",
       "lucide": null,
-      "sf_symbol": "plus",
-      "material": "add",
+      "sf_symbol": "person.badge.plus",
+      "material": "person_add",
       "material_fill": false,
-      "owner": "ADR 0166 R-PAGEHEADER-1"
+      "owner": "ADR 0179 R-FOLLOW-1"
+    },
+    {
+      "meaning": "Following",
+      "shape": "filled person",
+      "lucide": null,
+      "sf_symbol": "person.fill",
+      "material": "person",
+      "material_fill": true,
+      "owner": "ADR 0179 R-FOLLOW-1"
+    },
+    {
+      "meaning": "Played",
+      "shape": "check mark",
+      "lucide": null,
+      "sf_symbol": "checkmark",
+      "material": "check",
+      "material_fill": false,
+      "owner": "ADR 0179 R-CHECK-1. ADR 0178 R-EPISODEROW-3"
+    },
+    {
+      "meaning": "Mark as Played",
+      "shape": "check mark",
+      "lucide": null,
+      "sf_symbol": "checkmark",
+      "material": "check",
+      "material_fill": false,
+      "owner": "ADR 0178 R-LISTEN-6"
     },
     {
       "meaning": "Support links",
