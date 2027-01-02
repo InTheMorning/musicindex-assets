@@ -461,11 +461,19 @@
     },
     {
       "meaning": "sort",
-      "shape": "arrow up and arrow down, or lines of decreasing length",
+      "shape": "arrow up and arrow down",
       "lucide": "arrow-up-down",
-      "sf_symbol": "arrow.up.arrow.down",
+      "sf_symbol": null,
+      "material": null
+    },
+    {
+      "meaning": "list menu",
+      "shape": "three lines of decreasing length",
+      "lucide": null,
+      "sf_symbol": "line.3.horizontal.decrease",
       "material": "sort",
-      "material_fill": false
+      "material_fill": false,
+      "owner": "musicindex ADR 0181 R-PHONEMENU-1 item 3"
     },
     {
       "meaning": "Reverse order",
@@ -588,7 +596,7 @@
       "meaning": "tile view",
       "shape": "four squares in two rows",
       "lucide": "grid-2x2",
-      "sf_symbol": "square.grid.2x2",
+      "sf_symbol": null,
       "material": null
     },
     {

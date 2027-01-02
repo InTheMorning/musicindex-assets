@@ -666,8 +666,8 @@
       "license": "ISC, with MIT for the Feather-derived icons (icons/lucide/LICENSE-LUCIDE)"
     },
     "icons/map.json": {
-      "sha256": "9fa293e5a06df0564f6db3282a95215ba2c9264e0c9492183b8841214cb14815",
-      "bytes": 20310,
+      "sha256": "25c5fba172dbce8cba87f8e6fee9f1c9f4cf05f0081b75d97b3982fd79c76c2b",
+      "bytes": 20496,
       "license": "All rights reserved (LICENSE)"
     },
     "icons/material/LICENSE-MATERIAL": {
